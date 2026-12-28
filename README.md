@@ -1,9 +1,8 @@
 # DCIT 201 Assignment 2: Object-Oriented PHP
 
 **Name:** Albert Nagotey  
-**Student ID:** 224900079  
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment2-php-224900079
-
+**Student ID:** 224900079   
+**Repository:** https://github.com/bigbama09/dcit201-assignment2-php-224900079
 ## How to run
 
 PHP 8.1 or later is required. From the top folder:
